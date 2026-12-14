@@ -2,10 +2,10 @@ projects:
   - visual-rl-robot-arm
   - autonomous-rover-erc
   - human-following-unitree
-  - rl-locomotion-policy
-  - kinematic-walking-controller
-  - motion-planning-algorithms
   - robot-learning-series
+  - kinematic-walking-controller
+  - rl-locomotion-policy
+  - motion-planning-algorithms
   - rocket-landing-mpc
   - biped-trajectory-optimization
   - engine-idle-speed-controller
