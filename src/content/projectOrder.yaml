@@ -5,6 +5,7 @@ projects:
   - rl-locomotion-policy
   - kinematic-walking-controller
   - motion-planning-algorithms
+  - robot-learning-series
   - rocket-landing-mpc
   - biped-trajectory-optimization
   - engine-idle-speed-controller

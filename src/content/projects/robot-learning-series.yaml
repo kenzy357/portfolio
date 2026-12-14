@@ -1,0 +1,16 @@
+title: "Robot Learning: Project Series"
+place: ETH Zurich
+status: Simulation
+realHardware: false
+summary: From inverse kinematics to imitation and reinforcement learning on a robot arm.
+bullets:
+  - Implemented damped least-squares inverse kinematics and PID control with quintic trajectories on an SO-100 arm in MuJoCo.
+  - Collected teleoperated demonstrations and trained a pick-and-place policy around obstacles, improved with DAgger for out-of-distribution scenes.
+  - Implemented PPO and SAC from scratch and compared on-policy and off-policy learning on a continuous-control tracking task.
+tools:
+  - Python
+  - PyTorch
+  - MuJoCo
+  - Gymnasium
+image: /images/projects/robot-learning-series.jpg
+figure: none
